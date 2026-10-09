@@ -1,0 +1,29 @@
+object_id: ngc2174
+date_utc: "2026-10-08"
+location: "Dnipropetrovska oblast, UA"
+bortle: 5
+camera: "Player One Poseidon-C"
+sensor_temp_c: -10
+mount: "AZ-EQ5 GT"
+telescope: "Arsenal GSO 203/1000 N (f/5)"
+coma_corrector: "TS GPU CC"
+filters: ["Antlia ALP-T Dualband 3nm SII & OIII"]
+guiding: { camera: "ZWO ASI 120 M", rms_arcsec: null, software: "PHD2" }
+subs:
+  - band: "SII + OIII (Antlia ALP-T 3nm)"
+    gain: 125
+    offset: 25
+    exposure_s: 180
+    count: 40
+calibration:
+  bias: 100
+  darks: { exposure_s: 180, count: 50, temp_c: -10 }
+  flats: { count: 36, method: "flat panel" }
+stacking_software: "PixInsight (WBPP)"
+processing_software: ["PixInsight", "BlurXTerminator", "GraXpert Denoise"]
+finals:
+  - path: "images/ngc2174/final/NGC2174_v1.png"
+    preview: "thumbnails/ngc2174_800.jpg"
+    plate_solved: true
+    title: "Туманність Голова Мавпи (NGC 2174)"
+notes: "Загальна експозиція 2 год (40×180 с), зйомка в ніч 8–9 жовтня 2026"
