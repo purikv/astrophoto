@@ -7,23 +7,28 @@ sensor_temp_c: -10
 mount: "AZ-EQ5 GT"
 telescope: "Arsenal GSO 203/1000 N (f/5)"
 coma_corrector: "TS GPU CC"
-filters: ["Antlia ALP-T Dualband 3nm SII & OIII"]
+filters: ["Antlia ALP-T Dualband 3nm SII & OIII", "Antlia ALP-T Dualband 3nm Ha & OIII"]
 guiding: { camera: "ZWO ASI 120 M", rms_arcsec: null, software: "PHD2" }
 subs:
   - band: "SII + OIII (Antlia ALP-T 3nm)"
     gain: 125
     offset: 25
     exposure_s: 180
-    count: 40
+    count: 107
+  - band: "Ha + OIII (Antlia ALP-T 3nm)"
+    gain: 125
+    offset: 25
+    exposure_s: 180
+    count: 83
 calibration:
   bias: 100
   darks: { exposure_s: 180, count: 50, temp_c: -10 }
-  flats: { count: 36, method: "flat panel" }
+  flats: { count: 108, method: "flat panel" }
 stacking_software: "PixInsight (WBPP)"
 processing_software: ["PixInsight", "BlurXTerminator", "GraXpert Denoise"]
 finals:
-  - path: "images/ngc2174/final/NGC2174_v1.png"
+  - path: "images/ngc2174/final/NGC2174_v6.png"
     preview: "thumbnails/ngc2174_800.jpg"
     plate_solved: true
     title: "Туманність Голова Мавпи (NGC 2174)"
-notes: "Загальна експозиція 2 год (40×180 с), зйомка в ніч 8–9 жовтня 2026"
+notes: "Загальна експозиція 9 год 30 хв за 3 ночі 8–12 жовтня 2026: SII+OIII 107×180 с, Ha+OIII 83×180 с"
